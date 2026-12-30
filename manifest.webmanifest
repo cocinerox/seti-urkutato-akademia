@@ -1,0 +1,29 @@
+{
+ "name": "Űrkutató Akadémia",
+ "short_name": "Űrkutató Akadémia",
+ "lang": "hu",
+ "description": "Játékos, nem hivatalos szabálytanuló a SETI társasjátékhoz, Rozival, a marsjáróval.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#27306e",
+ "theme_color": "#093a58",
+ "icons": [
+  {
+   "src": "ikon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "ikon-teli-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
